@@ -1,0 +1,22 @@
+<launch>
+    <!-- obstacle_detection节点启动文件 -->
+    <node pkg="obstacle_detection" type="obstacle_detection_node" name="obstacle_detection" output="screen">
+        <!-- 参数设置 -->
+        <param name="selfRadius" type="double" value="0.55" />
+        <param name="setangle" type="double" value="40.0" />
+        <param name="min_height" type="double" value="-0.34" />
+        <param name="max_height" type="double" value="1.15" />
+        <param name="radius_search" type="double" value="1.2" />
+        <param name="debug" type="bool" value="1" />
+        <param name="merge_size" type="int" value="5" />
+        <param name="StatisticalOutlierRemoval" type="bool" value="1" />
+        <param name="use_mls" type="bool" value="1" />
+        
+        
+    </node>
+</launch>
+
+
+
+    
+    

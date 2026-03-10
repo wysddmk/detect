@@ -1,0 +1,10 @@
+<launch>
+    <!-- obstacle_detection节点启动文件 -->
+    <node pkg="obstacle_detection" type="obstacle_detection_node" name="obstacle_detection" output="screen">
+        <!-- 参数设置 -->
+        <param name="selfRadius" type="double" value="0.5" />
+        <param name="setangle" type="double" value="30.0" />
+        
+       
+    </node>
+</launch>
